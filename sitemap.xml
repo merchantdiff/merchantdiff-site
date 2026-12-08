@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/</loc></url>
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/updates.html</loc></url>
-<url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/abandonedcheckouturl-now-requires-level-2-protected-customer-data-access.html</loc><lastmod>2026-11-20T07:23:39Z</lastmod></url>
+<url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/abandonedcheckouturl-now-requires-level-2-protected-customer-data-access.html</loc><lastmod>2026-12-08T02:10:23Z</lastmod></url>
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/add-actor-field-to-subscription-contract-and-billing-attempt-mutations.html</loc><lastmod>2026-10-19T22:24:05Z</lastmod></url>
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/add-includeinactive-argument-to-inventorylevels-and-inventorylevel-fields.html</loc><lastmod>2026-10-09T22:42:01Z</lastmod></url>
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/add-isactive-field-to-inventorylevel.html</loc><lastmod>2026-10-01T18:37:52Z</lastmod></url>
@@ -74,13 +74,13 @@
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/discounts-allocator-function-api-developer-preview-has-ended.html</loc><lastmod>2026-12-04T07:58:49Z</lastmod></url>
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/discounts-can-now-be-included-in-rollouts.html</loc><lastmod>2026-10-21T17:16:35Z</lastmod></url>
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/displayname-no-longer-exposes-unapproved-email-or-phone.html</loc><lastmod>2026-12-05T07:55:54Z</lastmod></url>
-<url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/downgrade-app-access-scopes-from-write-to-read.html</loc><lastmod>2026-12-04T20:55:29Z</lastmod></url>
+<url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/downgrade-app-access-scopes-from-write-to-read.html</loc><lastmod>2026-12-08T02:10:23Z</lastmod></url>
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/draft-order-and-transfer-shipment-inventory-is-moving-from-reserved-to-committed.html</loc><lastmod>2026-12-04T07:58:49Z</lastmod></url>
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/draft-order-deposit-fields-now-available-in-the-admin-and-customer-account-graphql-apis.html</loc><lastmod>2026-11-19T20:42:34Z</lastmod></url>
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/draft-order-discount-permission.html</loc><lastmod>2026-12-04T07:58:49Z</lastmod></url>
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/draftorderlineitemgrams-field-removed-in-2026-07.html</loc><lastmod>2026-09-21T19:32:15Z</lastmod></url>
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/dynamic-complexity-cost-for-metafieldsset-mutation.html</loc><lastmod>2026-10-19T22:24:05Z</lastmod></url>
-<url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/edit-manual-order-level-discounts-during-an-order-edit.html</loc><lastmod>2026-12-04T20:55:29Z</lastmod></url>
+<url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/edit-manual-order-level-discounts-during-an-order-edit.html</loc><lastmod>2026-12-08T02:10:23Z</lastmod></url>
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/eventbridgeserverpixelupdate-and-pubsubserverpixelupdate-now-require-user-access-to-the-app.html</loc><lastmod>2026-11-25T21:45:51Z</lastmod></url>
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/events-subscription-query-complexity-limit-is-changing-to-100-points.html</loc><lastmod>2026-11-17T20:59:20Z</lastmod></url>
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/exclusive-timestamp-filters.html</loc><lastmod>2026-10-21T17:16:35Z</lastmod></url>
@@ -131,7 +131,7 @@
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/lineitem-weight-field-now-available-in-public-admin-api.html</loc><lastmod>2026-09-21T19:32:15Z</lastmod></url>
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/manage-packed-product-dimensions-with-the-admin-graphql-api.html</loc><lastmod>2026-10-12T19:30:31Z</lastmod></url>
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/manage-packed-product-dimensions-with-the-graphql-admin-api.html</loc><lastmod>2026-10-28T22:39:04Z</lastmod></url>
-<url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/managed-mode-for-shopify-tax-is-released.html</loc><lastmod>2026-12-04T20:55:29Z</lastmod></url>
+<url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/managed-mode-for-shopify-tax-is-released.html</loc><lastmod>2026-12-08T02:10:23Z</lastmod></url>
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/market-driven-delivery-profiles-admin-api.html</loc><lastmod>2026-11-05T20:00:27Z</lastmod></url>
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/market-driven-shipping-now-available-in-feature-preview.html</loc><lastmod>2026-11-20T20:26:59Z</lastmod></url>
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/market-metafields-break-ties-between-equally-specific-markets-by-market-handle.html</loc><lastmod>2026-12-03T07:35:26Z</lastmod></url>
@@ -214,14 +214,14 @@
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/remove-pricerule-from-draft-order-discount-warning.html</loc><lastmod>2026-10-19T22:24:05Z</lastmod></url>
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/removed-session-currentsession-staffmemberid-from-pos-ui-extensions-2026-10.html</loc><lastmod>2026-10-22T17:15:08Z</lastmod></url>
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/removing-deprecated-private-and-publicread-enums-on-metaobject-definitions.html</loc><lastmod>2026-10-21T04:55:57Z</lastmod></url>
-<url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/removing-marketcurrencysettingsupdate-mutation.html</loc><lastmod>2026-12-04T20:55:29Z</lastmod></url>
+<url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/removing-marketcurrencysettingsupdate-mutation.html</loc><lastmod>2026-12-08T02:10:24Z</lastmod></url>
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/removing-outdated-polaris-reference-docs.html</loc><lastmod>2026-09-21T19:32:15Z</lastmod></url>
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/removing-storefront-visibility-field-on-metaobject-field-definitions.html</loc><lastmod>2026-09-21T19:32:15Z</lastmod></url>
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/replacing-or-deleting-a-shopify-hosted-file-no-longer-purges-its-cdn-url.html</loc><lastmod>2026-10-01T18:37:52Z</lastmod></url>
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/report-fulfillment-order-progress-with-new-fulfillmentorderreportprogress-graphql-mutation.html</loc><lastmod>2026-09-21T19:32:15Z</lastmod></url>
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/request-a-bundle-size-exception-for-existing-ui-extensions.html</loc><lastmod>2026-10-28T22:39:04Z</lastmod></url>
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/rest-gift-card-line-item-id-will-become-read-only-in-api-version-2027-01.html</loc><lastmod>2026-11-27T21:22:59Z</lastmod></url>
-<url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/retry-declined-added-to-customerpaymentmethodrevocationreason.html</loc><lastmod>2026-12-04T20:55:29Z</lastmod></url>
+<url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/retry-declined-added-to-customerpaymentmethodrevocationreason.html</loc><lastmod>2026-12-08T02:10:23Z</lastmod></url>
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/return-policy-profiles-are-now-available-in-the-graphql-admin-api.html</loc><lastmod>2026-10-19T22:24:05Z</lastmod></url>
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/rolloutchange-now-includes-applyresult.html</loc><lastmod>2026-12-04T20:55:29Z</lastmod></url>
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/securing-your-app-together.html</loc><lastmod>2026-12-04T07:58:49Z</lastmod></url>
@@ -261,8 +261,8 @@
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/the-ordercancel-mutation-now-returns-a-structured-jobresult.html</loc><lastmod>2026-12-03T07:35:26Z</lastmod></url>
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/the-shopify-account-component-for-customer-accounts-is-now-a-theme-store-requirement.html</loc><lastmod>2026-10-28T22:39:05Z</lastmod></url>
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/the-shopify-cli-app-release-force-flag-is-deprecated-and-will-be-removed.html</loc><lastmod>2026-09-21T19:32:15Z</lastmod></url>
-<url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/theme-edit-changes-in-the-rollouts-api.html</loc><lastmod>2026-12-04T07:58:49Z</lastmod></url>
-<url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/timestamp-whole-seconds.html</loc><lastmod>2026-12-04T20:55:29Z</lastmod></url>
+<url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/theme-edit-changes-in-the-rollouts-api.html</loc><lastmod>2026-12-08T02:10:23Z</lastmod></url>
+<url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/timestamp-whole-seconds.html</loc><lastmod>2026-12-08T02:10:23Z</lastmod></url>
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/totalunsettledset-calculation-fixed-for-pending-captures.html</loc><lastmod>2026-10-07T23:08:37Z</lastmod></url>
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/ui-extensions-now-support-a-larger-number-of-locales.html</loc><lastmod>2026-12-04T07:58:49Z</lastmod></url>
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/unchanged-carts-no-longer-trigger-carts-update-webhooks.html</loc><lastmod>2026-12-03T07:35:26Z</lastmod></url>
