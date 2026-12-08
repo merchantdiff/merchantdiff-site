@@ -50,7 +50,7 @@
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/checkout-footer-visibility-now-applies-to-merchant-configurable-content.html</loc><lastmod>2026-10-21T17:16:35Z</lastmod></url>
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/checkout-mcp-and-cart-mcp-now-support-ucp-buyer-consent.html</loc><lastmod>2026-10-28T22:39:04Z</lastmod></url>
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/color-palettes.html</loc><lastmod>2026-10-28T22:39:05Z</lastmod></url>
-<url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/create-and-delete-dev-stores-in-shopify-cli.html</loc><lastmod>2026-12-03T07:35:26Z</lastmod></url>
+<url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/create-and-delete-dev-stores-in-shopify-cli.html</loc><lastmod>2026-12-08T18:38:52Z</lastmod></url>
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/create-channel-markets-with-the-graphql-admin-api.html</loc><lastmod>2026-10-19T22:24:05Z</lastmod></url>
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/create-subscriptions-contracts-without-payment-methods.html</loc><lastmod>2026-09-21T19:32:15Z</lastmod></url>
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/create-unpaid-orders-from-subscription-billing-attempts.html</loc><lastmod>2026-09-26T00:35:54Z</lastmod></url>
@@ -207,7 +207,7 @@
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/purchase-order-read-api.html</loc><lastmod>2026-10-19T22:24:05Z</lastmod></url>
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/purchase-type-filtering-now-enforced-for-app-discounts.html</loc><lastmod>2026-10-25T16:28:30Z</lastmod></url>
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/query-sp-fee-details-with-the-graphql-admin-api.html</loc><lastmod>2026-09-25T18:31:39Z</lastmod></url>
-<url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/query-your-app-s-logs-in-shopify-cli-with-shopify-app-logs.html</loc><lastmod>2026-12-03T07:35:26Z</lastmod></url>
+<url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/query-your-app-s-logs-in-shopify-cli-with-shopify-app-logs.html</loc><lastmod>2026-12-08T18:38:52Z</lastmod></url>
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/read-rollouts.html</loc><lastmod>2026-10-19T22:24:05Z</lastmod></url>
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/removal-of-itemnotstockedatlocation-error.html</loc><lastmod>2026-10-21T17:16:35Z</lastmod></url>
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/removal-of-pretaxprice-from-the-order-rest-admin-api.html</loc><lastmod>2026-09-21T19:32:15Z</lastmod></url>
@@ -225,6 +225,7 @@
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/return-policy-profiles-are-now-available-in-the-graphql-admin-api.html</loc><lastmod>2026-10-19T22:24:05Z</lastmod></url>
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/rolloutchange-now-includes-applyresult.html</loc><lastmod>2026-12-04T20:55:29Z</lastmod></url>
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/securing-your-app-together.html</loc><lastmod>2026-12-04T07:58:49Z</lastmod></url>
+<url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/service-account-tokens-no-longer-receive-app-client-secrets.html</loc><lastmod>2026-12-08T18:38:52Z</lastmod></url>
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/set-product-categories-on-custom-line-items-in-draft-orders-and-order-edits.html</loc><lastmod>2026-10-21T17:16:35Z</lastmod></url>
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/setting-includerestofworld-to-true-returns-an-error-in-api-version-2027-01.html</loc><lastmod>2026-09-23T18:33:06Z</lastmod></url>
 <url><loc>https://merchantdiff.github.io/merchantdiff-site/changes/ship-and-pickup-in-one-order-feature-preview.html</loc><lastmod>2026-10-19T22:24:05Z</lastmod></url>
